@@ -1,0 +1,2 @@
+The latest blog post at ocelot.ca/blog is
+<a href="http://ocelot.ca/blog/blog/2020/01/12/convert-sql-stored-procedures-to-lua-functions/">Convert SQL stored procedures to Lua functions</a>. It's an undocumented alpha feature, we're still evaluating whether anyone cares. If you do, please let us know via the mechanisms suggested at the end of the blog post.
